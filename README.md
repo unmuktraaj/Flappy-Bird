@@ -13,7 +13,7 @@ Play directly in your browser (desktop & mobile friendly):
 - **Web Version (`index.html`):** Single-file HTML5 Canvas game with tilt physics, animated custom bird, responsive controls, and persistent high score via `localStorage`.
 - **Desktop Version (`main.py`):** Built with Python & Pygame featuring modular OOP design, high-score tracking in `highscore.txt`, modern HUD, pause overlay, and Game Over card.
 - **Dynamic Difficulty:** Pipe scrolling speed gradually increases every 5 points.
-- **Pause & Quick Restart:** Pause anytime with `P`, and restart instantly using `R`, `Space`, `Enter`, or by clicking Restart.
+- **Pause & Quick Restart:**  Pause anytime with `P`, and restart instantly using `R`, `Space`, `Enter`, or by clicking Restart.
 
 ## Controls
 | Action | Web Version | Python Version |
